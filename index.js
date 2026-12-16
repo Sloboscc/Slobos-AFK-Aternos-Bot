@@ -14,7 +14,8 @@ const https = require("https");
 // ============================================================
 const app = express();
 app.use(express.json());
-const PORT = process.env.PORT || 5000;
+host: 'CsDosAmigos-k6LW.aternos.me',
+port: 19132,
 
 // Bot state tracking
 let botState = {
