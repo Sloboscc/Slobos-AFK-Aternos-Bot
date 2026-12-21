@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "fatalisSMP.aternos.me",
+    "port": 29360,
     "version": "",
     "try-creative": false
   },
@@ -31,9 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
-        "I like to play Minecraft!"
+       "rajveer ki maa ki chut ",
+        "tatti ka pani joshi tufani!",
+        "Asa mat karo meri jaan "
       ]
     },
     "chat-log": true,
@@ -52,9 +52,9 @@
       "enabled": true,
       "interval": 5000
     },
-    "random-jump": {
+    "jump": {
       "enabled": true,
-      "interval": 10000
+      "interval": 1
     }
   },
   "modules": {
