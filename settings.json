@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "FRAKEKING-SMP.aternos.me:41175",
+    "port": 41175,
     "version": "",
     "try-creative": false
   },
